@@ -49,6 +49,7 @@
     "uuid": "^11.1.1",
     "webpack-dev-middleware": "^8.9.0",
     "webpack-dev-server": "^6.4.1",
-    "websocket-driver": "^0.8.3"
+    "websocket-driver": "^0.8.3",
+    "domutils": "^4.1.0"
   }
 }
