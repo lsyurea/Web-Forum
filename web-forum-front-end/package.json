@@ -41,6 +41,7 @@
     "@tootallnate/once": "^3.0.1",
     "css-what": "^8.1.0",
     "glob": "^15.0.8",
+    "minimatch@^11.0.0": "^11.0.31",
     "nth-check": "^3.0.1",
     "postcss": "^8.5.35",
     "serialize-javascript": "^7.1.5",
