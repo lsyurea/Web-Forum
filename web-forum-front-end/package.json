@@ -40,7 +40,7 @@
   "overrides": {
     "@tootallnate/once": "^3.0.1",
     "css-what": "^8.1.0",
-    "glob": "^15.0.8",
+    "glob": "^15.0.14",
     "minimatch@^11.0.0": "^11.0.31",
     "nth-check": "^3.0.1",
     "postcss": "^8.5.35",
@@ -51,6 +51,8 @@
     "webpack-dev-middleware": "^8.9.0",
     "webpack-dev-server": "^6.4.1",
     "websocket-driver": "^0.8.3",
+    "ws@^7.0.0": "^7.5.16",
+    "ws@^8.0.0": "^8.23.4",
     "domutils": "^4.1.0"
   }
 }
